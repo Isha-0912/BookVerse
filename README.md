@@ -56,3 +56,10 @@ Users can manage books with different reading statuses:
 - Google Books API
 
 ## 📂 Project Structure
+BookVerse
+│
+├── bookversebackend
+│ └── Spring Boot Backend
+│
+└── bookversefrontend
+└── React Frontend
