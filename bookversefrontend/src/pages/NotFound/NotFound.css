@@ -1,0 +1,37 @@
+.not-found{
+
+    height:100vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.not-found h1{
+
+    font-size:90px;
+
+    color:#2563eb;
+
+}
+
+.not-found p{
+
+    margin:20px 0;
+
+}
+
+.not-found a{
+
+    color:#2563eb;
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+}

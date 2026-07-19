@@ -1,0 +1,21 @@
+.rating{
+
+    display:flex;
+
+    gap:4px;
+
+    font-size:20px;
+
+}
+
+.rating span{
+
+    color:#d1d5db;
+
+}
+
+.rating .filled{
+
+    color:#f59e0b;
+
+}

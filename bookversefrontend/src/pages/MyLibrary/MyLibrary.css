@@ -1,0 +1,32 @@
+.my-library {
+    width: 90%;
+    margin: 40px auto;
+}
+
+.my-library h1 {
+    margin-bottom: 30px;
+}
+
+.my-library section {
+    margin-bottom: 50px;
+}
+
+.my-library h2 {
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.my-library p {
+    color: #777;
+}
+.book-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+
+    gap: 25px;
+
+    margin-top: 20px;
+
+}

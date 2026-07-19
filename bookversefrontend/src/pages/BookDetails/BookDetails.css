@@ -1,0 +1,82 @@
+.book-details{
+
+    width:90%;
+
+    margin:40px auto;
+
+}
+
+.book-info{
+
+    display:flex;
+
+    gap:50px;
+
+    margin-bottom:50px;
+
+}
+
+.book-info img{
+
+    width:280px;
+
+    border-radius:12px;
+
+    box-shadow:0 8px 18px rgba(0,0,0,.15);
+
+}
+
+.book-content{
+
+    flex:1;
+
+}
+
+.book-content h1{
+
+    margin-bottom:15px;
+
+}
+
+.book-content h3{
+
+    color:#555;
+
+    margin-bottom:20px;
+
+}
+
+.book-content p{
+
+    margin:20px 0;
+
+    line-height:1.8;
+
+}
+
+.book-content button{
+
+    width:220px;
+
+}
+
+.reviews h2{
+
+    margin-bottom:20px;
+
+}
+.book-description{
+
+    margin-top:20px;
+
+    line-height:1.8;
+
+    color:#444;
+
+}
+
+.book-description br{
+
+    margin-bottom:10px;
+
+}

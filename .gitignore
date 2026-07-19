@@ -1,0 +1,23 @@
+# React
+bookversefrontend/node_modules/
+bookversefrontend/build/
+
+# Spring Boot
+bookversebackend/target/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# Logs
+*.log
+
+# Environment files
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+# Backend environment
+bookversebackend/bookversebackend/src/main/resources/application.properties
